@@ -5,10 +5,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-import pytest
-
 from homeassistant.const import CONF_API_KEY, CONF_URL, CONF_VERIFY_SSL
-
+import pytest
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 from custom_components.probeglass.const import DOMAIN
