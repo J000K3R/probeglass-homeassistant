@@ -19,7 +19,7 @@
   </g>
   <text x="168" y="168" font-family="'Bricolage Grotesque', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="76" font-weight="750" fill="#eaf0f8" letter-spacing="-2">ProbeGlass</text>
   <text x="74" y="236" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="30" fill="#9eabc0">Your homelab monitor, inside Home Assistant.</text>
-  <text x="74" y="288" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21" fill="#6d7a90">Every sensor an entity. Read-only key. Installs through HACS.</text>
+  <text x="74" y="288" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="21" fill="#6d7a90">Every sensor an entity. Read-only key. Installs through the Marketplace.</text>
   <!-- A glass panel of entities, as Home Assistant would list them -->
   <g transform="translate(820 58)">
     <rect width="388" height="244" rx="22" fill="url(#glass)" stroke="#a0b2d2" stroke-opacity=".18"/>

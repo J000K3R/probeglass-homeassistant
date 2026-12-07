@@ -7,13 +7,13 @@
 <p align="center">
   <a href="https://github.com/J000K3R/probeglass-homeassistant/actions/workflows/validate.yml"><img src="https://github.com/J000K3R/probeglass-homeassistant/actions/workflows/validate.yml/badge.svg" alt="Validate" height="20"></a>
   <a href="https://github.com/J000K3R/probeglass-homeassistant/releases"><img src="https://img.shields.io/github/v/release/J000K3R/probeglass-homeassistant?sort=semver" alt="Release" height="20"></a>
-  <a href="https://hacs.xyz"><img src="https://img.shields.io/badge/HACS-custom-41BDF5.svg" alt="HACS custom repository" height="20"></a>
+  <a href="https://www.home-assistant.io/integrations/marketplace/"><img src="https://img.shields.io/badge/Home%20Assistant-Marketplace-41BDF5.svg" alt="Home Assistant Marketplace" height="20"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT" height="20"></a>
   <a href="https://j000k3r.github.io/probeglass-docs/about"><img src="https://img.shields.io/badge/hobby%20project-no%20support%2C%20no%20warranty-orange" alt="Hobby project" height="20"></a>
 </p>
 
 <p align="center">
-  <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=J000K3R&repository=probeglass-homeassistant&category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" alt="Open this repository in HACS" height="40"></a>
+  <a href="https://my.home-assistant.io/redirect/marketplace_repository/?owner=J000K3R&repository=probeglass-homeassistant&category=integration"><img src="https://my.home-assistant.io/badges/marketplace_repository.svg" alt="Open this repository in the Home Assistant Marketplace" height="40"></a>
   &nbsp;
   <a href="https://mos-official.net/de/apps.html?search=probeglass"><img src="docs/images/mos-hub.svg" alt="Find ProbeGlass in the MOS Hub" height="40"></a>
 </p>
@@ -52,15 +52,18 @@ longer want it.
 ## Requirements
 
 - ProbeGlass **0.5.0** or later (read-only keys arrived there)
-- Home Assistant **2026.3** or later
-- [HACS](https://hacs.xyz)
+- Home Assistant **2026.11** or later for the built-in Marketplace, or
+  **2026.3** or later with [HACS](https://hacs.xyz)
 
 ## Installation
 
-1. Open HACS with the button above, or add
-   `https://github.com/J000K3R/probeglass-homeassistant` under
-   **HACS → ⋮ → Custom repositories** with the type **Integration**.
-2. Install **ProbeGlass** and restart Home Assistant.
+<!-- ha-marketplace:exclude-start -->
+1. Open the Marketplace with the button above. Home Assistant offers to add the
+   repository and then to install **ProbeGlass**. On an older Home Assistant
+   with HACS, add `https://github.com/J000K3R/probeglass-homeassistant` under
+   **HACS → ⋮ → Custom repositories** with the type **Integration** instead.
+<!-- ha-marketplace:exclude-end -->
+2. Install **ProbeGlass** and restart Home Assistant if it asks you to.
 3. In ProbeGlass, open **Settings → Access → Read-only keys** and create a key
    named after Home Assistant. Copy it; it is shown once and starts with `pgr_`.
 4. In Home Assistant, go to **Settings → Devices & services → Add integration**,
@@ -103,7 +106,7 @@ pip install -r requirements_test.txt ruff
 ruff check . && ruff format --check . && pytest -q
 ```
 
-Pushes run the HACS check, hassfest, ruff and the tests.
+Pushes run the HACS check (which the Marketplace uses too), hassfest, ruff and the tests.
 
 ## Related
 
