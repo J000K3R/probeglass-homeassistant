@@ -14,7 +14,9 @@ from .coordinator import ProbeGlassConfigEntry
 TO_REDACT = {CONF_API_KEY, "target"}
 
 
-async def async_get_config_entry_diagnostics(hass: HomeAssistant, entry: ProbeGlassConfigEntry) -> dict[str, Any]:
+async def async_get_config_entry_diagnostics(
+    hass: HomeAssistant, entry: ProbeGlassConfigEntry
+) -> dict[str, Any]:
     coordinator = entry.runtime_data
     return {
         "entry": async_redact_data(dict(entry.data), TO_REDACT),

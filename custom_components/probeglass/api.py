@@ -29,7 +29,9 @@ class ProbeGlassAuthError(ProbeGlassError):
 class ProbeGlassClient:
     """Talks to one ProbeGlass installation with one API key."""
 
-    def __init__(self, session: aiohttp.ClientSession, url: str, api_key: str, verify_ssl: bool = True) -> None:
+    def __init__(
+        self, session: aiohttp.ClientSession, url: str, api_key: str, verify_ssl: bool = True
+    ) -> None:
         self._session = session
         self._url = url.rstrip("/")
         self._api_key = api_key
