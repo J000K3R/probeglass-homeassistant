@@ -1,0 +1,18 @@
+{
+  "summary": {"total": 3, "up": 1, "down": 1, "warn": 0, "paused": 1, "unknown": 0,
+              "uptime_24h": 99.37282, "avg_latency_ms": 74.47346, "probes_24h": 4305,
+              "since": "2026-11-30T15:29:00Z", "uptime_7d": 99.76, "avg_latency_7d_ms": 74.6, "probes_7d": 30225},
+  "sensors": [
+    {"id": 7, "name": "DNS over TLS", "type": "tls", "target": "1.1.1.1:853", "enabled": true, "group": "Internet",
+     "site": "Frankfurt", "status": "up", "since": "2026-12-07T15:19:00Z", "latency_ms": 55.46, "avg_latency_ms": 63.1,
+     "fail_streak": 0, "uptime_24h": 100, "uptime_7d": 100, "uptime_30d": 100,
+     "message": "TLS 1.3 · certificate valid for 61 day(s)"},
+    {"id": 3, "name": "NAS SSH", "type": "tcp", "target": "nas.lan:22", "enabled": true, "group": "Storage",
+     "site": "", "status": "down", "since": "2026-12-07T14:02:00Z", "latency_ms": 0, "avg_latency_ms": 4.2,
+     "fail_streak": 5, "uptime_24h": 91.5, "uptime_7d": 98.7, "uptime_30d": 99.6, "message": "connection refused"},
+    {"id": 9, "name": "Printer", "type": "ping", "target": "printer.lan", "enabled": false, "group": "",
+     "site": "", "status": "paused", "since": "2026-12-01T08:00:00Z", "latency_ms": 0, "avg_latency_ms": 0,
+     "fail_streak": 0, "uptime_24h": 0, "uptime_7d": 0, "uptime_30d": 0}
+  ],
+  "incidents": [], "sites": [], "groups": []
+}

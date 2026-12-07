@@ -1,0 +1,63 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "problem": {
+        "default": "mdi:alert-circle",
+        "state": {
+          "off": "mdi:check-circle"
+        }
+      },
+      "reachable": {
+        "default": "mdi:lan-connect",
+        "state": {
+          "off": "mdi:lan-disconnect"
+        }
+      }
+    },
+    "sensor": {
+      "status": {
+        "default": "mdi:gauge",
+        "state": {
+          "up": "mdi:check-circle",
+          "warn": "mdi:alert",
+          "down": "mdi:close-circle",
+          "paused": "mdi:pause-circle",
+          "unknown": "mdi:help-circle"
+        }
+      },
+      "latency": {
+        "default": "mdi:timer-outline"
+      },
+      "uptime_24h": {
+        "default": "mdi:percent-circle"
+      },
+      "uptime_7d": {
+        "default": "mdi:percent-circle"
+      },
+      "uptime_30d": {
+        "default": "mdi:percent-circle"
+      },
+      "status_since": {
+        "default": "mdi:clock-outline"
+      },
+      "sensors_total": {
+        "default": "mdi:counter"
+      },
+      "sensors_up": {
+        "default": "mdi:check-circle"
+      },
+      "sensors_warn": {
+        "default": "mdi:alert"
+      },
+      "sensors_down": {
+        "default": "mdi:close-circle"
+      },
+      "sensors_paused": {
+        "default": "mdi:pause-circle"
+      },
+      "avg_latency": {
+        "default": "mdi:timer-outline"
+      }
+    }
+  }
+}

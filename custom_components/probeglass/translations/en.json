@@ -1,0 +1,125 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ProbeGlass",
+        "description": "Connect to your ProbeGlass installation. Create a read-only key under Settings → Access in ProbeGlass; it starts with pgr_.",
+        "data": {
+          "url": "Address",
+          "api_key": "Read-only key",
+          "verify_ssl": "Verify the TLS certificate"
+        },
+        "data_description": {
+          "url": "For example http://192.168.1.10:8080",
+          "api_key": "A read-only key is enough; the integration never changes anything.",
+          "verify_ssl": "Turn this off only for a self-signed certificate."
+        }
+      },
+      "reauth_confirm": {
+        "title": "New key for ProbeGlass",
+        "description": "ProbeGlass at {url} refused the key, most likely because it was revoked. Enter a new read-only key.",
+        "data": {
+          "api_key": "Read-only key"
+        }
+      },
+      "reconfigure": {
+        "title": "Change ProbeGlass connection",
+        "data": {
+          "url": "Address",
+          "api_key": "Read-only key",
+          "verify_ssl": "Verify the TLS certificate"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "ProbeGlass did not answer at this address.",
+      "invalid_auth": "ProbeGlass refused the key.",
+      "invalid_url": "This is not a valid address.",
+      "unknown": "Something unexpected went wrong; the log has the details."
+    },
+    "abort": {
+      "already_configured": "This ProbeGlass is already set up.",
+      "reauth_successful": "The new key works.",
+      "reconfigure_successful": "The connection was changed."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "problem": {
+        "name": "Problem"
+      },
+      "reachable": {
+        "name": "Reachable"
+      }
+    },
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "up": "Up",
+          "warn": "Warning",
+          "down": "Down",
+          "paused": "Paused",
+          "unknown": "Unknown"
+        },
+        "state_attributes": {
+          "message": {
+            "name": "Message"
+          },
+          "excuse": {
+            "name": "Excuse",
+            "state": {
+              "maintenance": "Maintenance",
+              "dependency": "Parent is down"
+            }
+          },
+          "type": {
+            "name": "Type"
+          },
+          "group": {
+            "name": "Group"
+          },
+          "site": {
+            "name": "Site"
+          },
+          "fail_streak": {
+            "name": "Failures in a row"
+          }
+        }
+      },
+      "latency": {
+        "name": "Latency"
+      },
+      "uptime_24h": {
+        "name": "Uptime 24h"
+      },
+      "uptime_7d": {
+        "name": "Uptime 7d"
+      },
+      "uptime_30d": {
+        "name": "Uptime 30d"
+      },
+      "status_since": {
+        "name": "Status since"
+      },
+      "sensors_total": {
+        "name": "Sensors"
+      },
+      "sensors_up": {
+        "name": "Sensors up"
+      },
+      "sensors_warn": {
+        "name": "Sensors with warning"
+      },
+      "sensors_down": {
+        "name": "Sensors down"
+      },
+      "sensors_paused": {
+        "name": "Sensors paused"
+      },
+      "avg_latency": {
+        "name": "Average latency"
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ProbeGlass",
+        "description": "Verbinde dich mit deiner ProbeGlass-Installation. Einen Nur-Lese-Schlüssel legst du in ProbeGlass unter Einstellungen → Zugang an; er beginnt mit pgr_.",
+        "data": {
+          "url": "Adresse",
+          "api_key": "Nur-Lese-Schlüssel",
+          "verify_ssl": "TLS-Zertifikat prüfen"
+        },
+        "data_description": {
+          "url": "Zum Beispiel http://192.168.1.10:8080",
+          "api_key": "Ein Nur-Lese-Schlüssel reicht; die Integration ändert nie etwas.",
+          "verify_ssl": "Nur bei einem selbst signierten Zertifikat ausschalten."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Neuer Schlüssel für ProbeGlass",
+        "description": "ProbeGlass unter {url} lehnt den Schlüssel ab, vermutlich wurde er widerrufen. Gib einen neuen Nur-Lese-Schlüssel ein.",
+        "data": {
+          "api_key": "Nur-Lese-Schlüssel"
+        }
+      },
+      "reconfigure": {
+        "title": "ProbeGlass-Verbindung ändern",
+        "data": {
+          "url": "Adresse",
+          "api_key": "Nur-Lese-Schlüssel",
+          "verify_ssl": "TLS-Zertifikat prüfen"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unter dieser Adresse antwortet kein ProbeGlass.",
+      "invalid_auth": "ProbeGlass lehnt den Schlüssel ab.",
+      "invalid_url": "Das ist keine gültige Adresse.",
+      "unknown": "Unerwarteter Fehler; Details stehen im Log."
+    },
+    "abort": {
+      "already_configured": "Dieses ProbeGlass ist bereits eingerichtet.",
+      "reauth_successful": "Der neue Schlüssel funktioniert.",
+      "reconfigure_successful": "Die Verbindung wurde geändert."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "problem": {
+        "name": "Störung"
+      },
+      "reachable": {
+        "name": "Erreichbar"
+      }
+    },
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "up": "Online",
+          "warn": "Warnung",
+          "down": "Offline",
+          "paused": "Pausiert",
+          "unknown": "Unbekannt"
+        },
+        "state_attributes": {
+          "message": {
+            "name": "Meldung"
+          },
+          "excuse": {
+            "name": "Grund",
+            "state": {
+              "maintenance": "Wartung",
+              "dependency": "Übergeordneter Sensor offline"
+            }
+          },
+          "type": {
+            "name": "Typ"
+          },
+          "group": {
+            "name": "Gruppe"
+          },
+          "site": {
+            "name": "Standort"
+          },
+          "fail_streak": {
+            "name": "Fehler in Folge"
+          }
+        }
+      },
+      "latency": {
+        "name": "Antwortzeit"
+      },
+      "uptime_24h": {
+        "name": "Verfügbarkeit 24 h"
+      },
+      "uptime_7d": {
+        "name": "Verfügbarkeit 7 Tage"
+      },
+      "uptime_30d": {
+        "name": "Verfügbarkeit 30 Tage"
+      },
+      "status_since": {
+        "name": "Status seit"
+      },
+      "sensors_total": {
+        "name": "Sensoren"
+      },
+      "sensors_up": {
+        "name": "Sensoren online"
+      },
+      "sensors_warn": {
+        "name": "Sensoren mit Warnung"
+      },
+      "sensors_down": {
+        "name": "Sensoren offline"
+      },
+      "sensors_paused": {
+        "name": "Sensoren pausiert"
+      },
+      "avg_latency": {
+        "name": "Mittlere Antwortzeit"
+      }
+    }
+  }
+}

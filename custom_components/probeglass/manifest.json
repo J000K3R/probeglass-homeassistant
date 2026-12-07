@@ -1,0 +1,12 @@
+{
+  "domain": "probeglass",
+  "name": "ProbeGlass",
+  "codeowners": ["@J000K3R"],
+  "config_flow": true,
+  "documentation": "https://github.com/J000K3R/probeglass-homeassistant",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/J000K3R/probeglass-homeassistant/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
