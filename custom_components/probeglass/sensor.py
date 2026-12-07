@@ -155,9 +155,7 @@ async def async_setup_entry(
         new = [i for i in coordinator.data.sensors if i not in known]
         known.update(new)
         if new:
-            async_add_entities(
-                ProbeGlassSensor(coordinator, i, d) for i in new for d in SENSOR_DESCRIPTIONS
-            )
+            async_add_entities(ProbeGlassSensor(coordinator, i, d) for i in new for d in SENSOR_DESCRIPTIONS)
 
     add_new()
     entry.async_on_unload(coordinator.async_add_listener(add_new))
