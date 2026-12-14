@@ -7,15 +7,17 @@
 <p align="center">
   <a href="https://github.com/J000K3R/probeglass-homeassistant/actions/workflows/validate.yml"><img src="https://github.com/J000K3R/probeglass-homeassistant/actions/workflows/validate.yml/badge.svg" alt="Validate" height="20"></a>
   <a href="https://github.com/J000K3R/probeglass-homeassistant/releases"><img src="https://img.shields.io/github/v/release/J000K3R/probeglass-homeassistant?sort=semver" alt="Release" height="20"></a>
-  <a href="https://www.home-assistant.io/integrations/marketplace/"><img src="https://img.shields.io/badge/Home%20Assistant-Marketplace-41BDF5.svg" alt="Home Assistant Marketplace" height="20"></a>
+  <a href="https://github.com/hacs/default/pull/15879"><img src="https://img.shields.io/badge/HACS-Default-41BDF5.svg" alt="In the HACS default catalog" height="20"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT" height="20"></a>
   <a href="https://j000k3r.github.io/probeglass-docs/about"><img src="https://img.shields.io/badge/hobby%20project-no%20support%2C%20no%20warranty-orange" alt="Hobby project" height="20"></a>
 </p>
 
 <p align="center">
-  <a href="https://my.home-assistant.io/redirect/marketplace_repository/?owner=J000K3R&repository=probeglass-homeassistant&category=integration"><img src="https://my.home-assistant.io/badges/marketplace_repository.svg" alt="Open this repository in the Home Assistant Marketplace" height="40"></a>
-  &nbsp;
-  <a href="https://mos-official.net/de/apps.html?search=probeglass"><img src="docs/images/mos-hub.svg" alt="Find ProbeGlass in the MOS Hub" height="40"></a>
+  <a href="https://github.com/J000K3R/probeglass"><b>ProbeGlass</b></a> ·
+  <a href="https://j000k3r.github.io/probeglass-website/"><b>Website</b></a> ·
+  <a href="https://j000k3r.github.io/probeglass-website/demo.html"><b>Live demo</b></a> ·
+  <a href="https://j000k3r.github.io/probeglass-docs/"><b>Documentation</b></a> ·
+  <a href="https://mos-official.net/de/apps.html?search=probeglass"><b>MOS Hub</b></a>
 </p>
 
 **ProbeGlass for Home Assistant** brings the sensors of your
@@ -27,7 +29,13 @@ Assistant tell you when the NAS goes quiet.
 The integration only reads. It signs in with a read-only key, so nothing in
 Home Assistant can change a sensor, a channel or a setting in ProbeGlass.
 
-## What you get
+<p align="center">
+  <a href="https://j000k3r.github.io/probeglass-website/demo.html"><img src="docs/images/headings/live-demo.svg" alt="Open the live demo: the real ProbeGlass dashboard in your browser" width="49%"></a>
+  <a href="https://mos-official.net/de/apps.html?search=probeglass"><img src="docs/images/headings/mos-hub-card.svg" alt="Install ProbeGlass from the MOS Hub: one click on MOS, nothing to prepare by hand" width="49%"></a>
+</p>
+
+<a name="what-you-get"></a>
+<p><img src="docs/images/headings/get.svg" alt="What you get" width="100%"></p>
 
 One device for the installation, and one device per ProbeGlass sensor.
 
@@ -49,21 +57,27 @@ New sensors appear in Home Assistant by themselves. A sensor you delete in
 ProbeGlass becomes unavailable; remove its device in Home Assistant when you no
 longer want it.
 
-## Requirements
+<a name="requirements"></a>
+<p><img src="docs/images/headings/requirements.svg" alt="Requirements" width="100%"></p>
 
 - ProbeGlass **0.5.0** or later (read-only keys arrived there)
 - Home Assistant **2026.11** or later for the built-in Marketplace, or
   **2026.3** or later with [HACS](https://hacs.xyz)
 
-## Installation
+<a name="installation"></a>
+<p><img src="docs/images/headings/install.svg" alt="Installation" width="100%"></p>
 
-<!-- ha-marketplace:exclude-start -->
-1. Open the Marketplace with the button above. Home Assistant offers to add the
-   repository and then to install **ProbeGlass**. On an older Home Assistant
-   with HACS, add `https://github.com/J000K3R/probeglass-homeassistant` under
-   **HACS → ⋮ → Custom repositories** with the type **Integration** instead.
-<!-- ha-marketplace:exclude-end -->
-2. Install **ProbeGlass** and restart Home Assistant if it asks you to.
+1. In Home Assistant, open **HACS** (the **Marketplace** since 2026.11), search
+   for **ProbeGlass** and install it.
+2. Restart Home Assistant if it asks you to.
+
+   <!-- ha-marketplace:exclude-start -->
+   Not found? Open it directly with this button, or on an older Home Assistant
+   add `https://github.com/J000K3R/probeglass-homeassistant` under
+   **HACS → ⋮ → Custom repositories** with the type **Integration**.
+
+   <a href="https://my.home-assistant.io/redirect/marketplace_repository/?owner=J000K3R&repository=probeglass-homeassistant&category=integration"><img src="https://my.home-assistant.io/badges/marketplace_repository.svg" alt="Open this repository in the Home Assistant Marketplace" height="40"></a>
+   <!-- ha-marketplace:exclude-end -->
 3. In ProbeGlass, open **Settings → Access → Read-only keys** and create a key
    named after Home Assistant. Copy it; it is shown once and starts with `pgr_`.
 4. In Home Assistant, go to **Settings → Devices & services → Add integration**,
@@ -73,7 +87,8 @@ longer want it.
 If you revoke the key later, Home Assistant asks for a new one. To change the
 address, use **Reconfigure** on the integration.
 
-## Example automation
+<a name="example-automation"></a>
+<p><img src="docs/images/headings/automation.svg" alt="Example automation" width="100%"></p>
 
 ```yaml
 automation:
@@ -91,14 +106,16 @@ automation:
             Down: {{ state_attr('binary_sensor.probeglass_problem', 'down_sensors') | join(', ') }}
 ```
 
-## How it works
+<a name="how-it-works"></a>
+<p><img src="docs/images/headings/how.svg" alt="How it works" width="100%"></p>
 
 Every 30 seconds the integration asks ProbeGlass for `/api/summary`, the same
 call the dashboard makes, and updates every entity from that one answer. The key
 travels in the `X-API-Key` header. Diagnostics downloads leave the key and the
 sensor targets out.
 
-## Development
+<a name="development"></a>
+<p><img src="docs/images/headings/development.svg" alt="Development" width="100%"></p>
 
 ```bash
 python3.13 -m venv .venv && . .venv/bin/activate
@@ -108,12 +125,18 @@ ruff check . && ruff format --check . && pytest -q
 
 Pushes run the HACS check (which the Marketplace uses too), hassfest, ruff and the tests.
 
-## Related
+<a name="related"></a>
+<p><img src="docs/images/headings/related.svg" alt="The ProbeGlass family" width="100%"></p>
 
-- [ProbeGlass](https://github.com/J000K3R/probeglass): the monitor itself
-- [Documentation](https://j000k3r.github.io/probeglass-docs/): installation, sensors, channels, the HTTP API
-- [Website](https://j000k3r.github.io/probeglass-website/): what it does, with pictures
+| | |
+| --- | --- |
+| [**ProbeGlass**](https://github.com/J000K3R/probeglass) | The monitor itself: one container, one SQLite file |
+| [**Website**](https://j000k3r.github.io/probeglass-website/) | What it does, with pictures |
+| [**Live demo**](https://j000k3r.github.io/probeglass-website/demo.html) | The real dashboard in your browser, filled with demo data |
+| [**Documentation**](https://j000k3r.github.io/probeglass-docs/) | Installation, sensors, channels, the HTTP API |
+| [**MOS Hub**](https://mos-official.net/de/apps.html?search=probeglass) | Install ProbeGlass on MOS with one click |
 
-## License
+<a name="license"></a>
+<p><img src="docs/images/headings/license.svg" alt="License" width="100%"></p>
 
 MIT. ProbeGlass is a hobby project: no support, no warranty.
