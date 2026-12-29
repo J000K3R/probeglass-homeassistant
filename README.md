@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://j000k3r.github.io/probeglass-website/">
+  <a href="https://probeglass.dev/">
     <img src="docs/images/banner.svg" alt="ProbeGlass for Home Assistant: every sensor of your homelab monitor as an entity." width="100%">
   </a>
 </p>
@@ -9,14 +9,14 @@
   <a href="https://github.com/J000K3R/probeglass-homeassistant/releases"><img src="https://img.shields.io/github/v/release/J000K3R/probeglass-homeassistant?sort=semver" alt="Release" height="20"></a>
   <a href="https://github.com/hacs/default/pull/15879"><img src="https://img.shields.io/badge/HACS-Default-41BDF5.svg" alt="In the HACS default catalog" height="20"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT" height="20"></a>
-  <a href="https://j000k3r.github.io/probeglass-docs/about"><img src="https://img.shields.io/badge/hobby%20project-no%20support%2C%20no%20warranty-orange" alt="Hobby project" height="20"></a>
+  <a href="https://docs.probeglass.dev/about"><img src="https://img.shields.io/badge/hobby%20project-no%20support%2C%20no%20warranty-orange" alt="Hobby project" height="20"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/J000K3R/probeglass"><b>ProbeGlass</b></a> ·
-  <a href="https://j000k3r.github.io/probeglass-website/"><b>Website</b></a> ·
-  <a href="https://j000k3r.github.io/probeglass-website/demo.html"><b>Live demo</b></a> ·
-  <a href="https://j000k3r.github.io/probeglass-docs/"><b>Documentation</b></a> ·
+  <a href="https://probeglass.dev/"><b>Website</b></a> ·
+  <a href="https://probeglass.dev/demo.html"><b>Live demo</b></a> ·
+  <a href="https://docs.probeglass.dev/"><b>Documentation</b></a> ·
   <a href="https://mos-official.net/de/apps.html?search=probeglass"><b>MOS Hub</b></a>
 </p>
 
@@ -30,10 +30,10 @@ The integration only reads. It signs in with a read-only key, so nothing in
 Home Assistant can change a sensor, a channel or a setting in ProbeGlass.
 
 > ProbeGlass is a vibe-coded hobby project: written in dialogue with an AI coding agent, MIT licensed, no warranty.
-> This integration is made the same way. [Who makes this, and how](https://j000k3r.github.io/probeglass-docs/about).
+> This integration is made the same way. [Who makes this, and how](https://docs.probeglass.dev/about).
 
 <p align="center">
-  <a href="https://j000k3r.github.io/probeglass-website/demo.html"><img src="docs/images/headings/live-demo.svg" alt="Open the live demo: the real ProbeGlass dashboard in your browser" width="49%"></a>
+  <a href="https://probeglass.dev/demo.html"><img src="docs/images/headings/live-demo.svg" alt="Open the live demo: the real ProbeGlass dashboard in your browser" width="49%"></a>
   <a href="https://mos-official.net/de/apps.html?search=probeglass"><img src="docs/images/headings/mos-hub-card.svg" alt="Install ProbeGlass from the MOS Hub: one click on MOS, nothing to prepare by hand" width="49%"></a>
 </p>
 
@@ -134,9 +134,9 @@ Pushes run the HACS check (which the Marketplace uses too), hassfest, ruff and t
 | | |
 | --- | --- |
 | [**ProbeGlass**](https://github.com/J000K3R/probeglass) | The monitor itself: one container, one SQLite file |
-| [**Website**](https://j000k3r.github.io/probeglass-website/) | What it does, with pictures |
-| [**Live demo**](https://j000k3r.github.io/probeglass-website/demo.html) | The real dashboard in your browser, filled with demo data |
-| [**Documentation**](https://j000k3r.github.io/probeglass-docs/) | Installation, sensors, channels, the HTTP API |
+| [**Website**](https://probeglass.dev/) | What it does, with pictures |
+| [**Live demo**](https://probeglass.dev/demo.html) | The real dashboard in your browser, filled with demo data |
+| [**Documentation**](https://docs.probeglass.dev/) | Installation, sensors, channels, the HTTP API |
 | [**MOS Hub**](https://mos-official.net/de/apps.html?search=probeglass) | Install ProbeGlass on MOS with one click |
 
 <a name="license"></a>
