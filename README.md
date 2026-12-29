@@ -29,6 +29,9 @@ Assistant tell you when the NAS goes quiet.
 The integration only reads. It signs in with a read-only key, so nothing in
 Home Assistant can change a sensor, a channel or a setting in ProbeGlass.
 
+> ProbeGlass is a vibe-coded hobby project: written in dialogue with an AI coding agent, MIT licensed, no warranty.
+> This integration is made the same way. [Who makes this, and how](https://j000k3r.github.io/probeglass-docs/about).
+
 <p align="center">
   <a href="https://j000k3r.github.io/probeglass-website/demo.html"><img src="docs/images/headings/live-demo.svg" alt="Open the live demo: the real ProbeGlass dashboard in your browser" width="49%"></a>
   <a href="https://mos-official.net/de/apps.html?search=probeglass"><img src="docs/images/headings/mos-hub-card.svg" alt="Install ProbeGlass from the MOS Hub: one click on MOS, nothing to prepare by hand" width="49%"></a>
@@ -139,4 +142,4 @@ Pushes run the HACS check (which the Marketplace uses too), hassfest, ruff and t
 <a name="license"></a>
 <p><img src="docs/images/headings/license.svg" alt="License" width="100%"></p>
 
-MIT. ProbeGlass is a hobby project: no support, no warranty.
+MIT, see [LICENSE](LICENSE).
