@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://probeglass.dev/">
-    <img src="docs/images/banner.svg" alt="ProbeGlass for Home Assistant: every sensor of your homelab monitor as an entity." width="100%">
+    <img src="docs/images/banner.svg" alt="ProbeGlass for Home Assistant: Probe everything. Miss nothing. Every sensor of your homelab monitor as an entity." width="100%">
   </a>
 </p>
 
